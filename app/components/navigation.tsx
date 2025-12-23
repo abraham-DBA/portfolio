@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
+import { ThemeToggle } from "./theme-toggle"
 
 interface NavigationProps {
   activeSection: string
@@ -46,10 +47,12 @@ export default function Navigation({ activeSection, setActiveSection }: Navigati
                 {link.name}
               </button>
             ))}
+            <ThemeToggle />
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="md:hidden flex items-center gap-4">
+            <ThemeToggle />
             <button onClick={() => setIsOpen(!isOpen)} className="text-foreground hover:text-primary transition-colors">
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>

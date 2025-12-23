@@ -1,49 +1,68 @@
 export default function Skills() {
   const skillCategories = [
-    {
-      title: "Data Engineering",
-      skills: [
-        "Apache Spark",
-        "Python",
-        "SQL",
-        "AWS (S3, Redshift, Lambda)",
-        "Apache Kafka",
-        "dbt",
-        "Airflow",
-        "Snowflake",
-      ],
-    },
-    {
-      title: "Backend Development",
-      skills: ["Node.js", "TypeScript", "PostgreSQL", "MongoDB", "REST APIs", "GraphQL", "Docker", "Kubernetes"],
-    },
-    {
-      title: "Frontend Development",
-      skills: [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Vue.js",
-        "State Management",
-        "Web Performance",
-        "Accessibility",
-      ],
-    },
-    {
-      title: "Cloud & DevOps",
-      skills: [
-        "AWS",
-        "Google Cloud",
-        "Terraform",
-        "CI/CD Pipelines",
-        "Git",
-        "Linux",
-        "Monitoring & Logging",
-        "Infrastructure as Code",
-      ],
-    },
-  ]
+  {
+    title: "Data Engineering & Databases",
+    skills: [
+      "Data Warehousing",
+      "ETL Processes",
+      "SQL",
+      "PostgreSQL",
+      "SQL Server",
+      "Oracle SQL",
+      "Query Optimization",
+      "Database Design",
+    ],
+  },
+  {
+    title: "Python Automation & Scraping",
+    skills: [
+      "Python",
+      "Selenium",
+      "Requests",
+      "BeautifulSoup",
+      "Task Automation",
+      "Web Scraping",
+      "Data Processing",
+      "System Integration",
+    ],
+  },
+  {
+    title: "Backend & Full-Stack Development",
+    skills: [
+      "Node.js",
+      "Next.js",
+      "JavaScript",
+      "REST APIs",
+      "Prisma ORM",
+      "Authentication & Authorization",
+      "Server-side Logic",
+    ],
+  },
+  {
+    title: "Frontend Development",
+    skills: [
+      "React",
+      "Next.js",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "Responsive Design",
+      "UI Integration",
+      "Performance Optimization",
+    ],
+  },
+  {
+    title: "DevOps & Tooling",
+    skills: [
+      "Docker",
+      "Git & GitHub",
+      "Linux Fundamentals",
+      "Environment Configuration",
+      "Deployment Basics",
+      "Debugging",
+    ],
+  },
+];
 
   return (
     <section id="skills" className="py-20 px-4 sm:px-6 lg:px-8 bg-secondary/10">

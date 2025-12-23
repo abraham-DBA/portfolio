@@ -31,15 +31,17 @@ export default function Hero({ setActiveSection }: HeroProps) {
 
             <div className="mb-12">
               <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                I build scalable data pipelines and modern web applications. With expertise in cloud architecture,
-                distributed systems, and full-stack development, I transform complex data challenges into elegant
-                solutions.
+                I design and build reliable data pipelines and full-stack web applications, combining data engineering with modern
+                web development. My work focuses on structuring data effectively, automating workflows with Python, and delivering
+                scalable applications using Next.js and Node.js.
               </p>
               <p className="text-base text-muted-foreground/80">
-                Currently architecting data platforms that process millions of events. Previously worked on real-time
-                analytics, API infrastructure, and customer-facing applications at leading tech companies.
+                I have hands-on experience working with relational databases such as PostgreSQL, SQL Server, and Oracle SQL,
+                developing ETL workflows, and integrating systems using Python automation and web scraping. I also build
+                production-ready applications with Prisma and Docker to ensure consistency and smooth deployment.
               </p>
             </div>
+
 
             <div className="flex flex-col sm:flex-row gap-4">
               <button
@@ -60,7 +62,7 @@ export default function Hero({ setActiveSection }: HeroProps) {
           <div className="flex justify-center">
             <div className="relative w-80 h-80 rounded-2xl overflow-hidden border-2 border-primary/30 shadow-2xl">
               <Image
-                src="/images/profile.jpg"
+                src="/images/me.jpeg"
                 alt="Alex Rivera - Data Engineer and Fullstack Developer"
                 fill
                 className="object-cover"
